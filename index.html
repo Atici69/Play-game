@@ -34,14 +34,4 @@
 </aside></main>
 <nav class="mobilebar"><button><span>⌂</span>Ana Sayfa</button><button><span>⚽</span>Spor</button><button><span>🎮</span>Oyunlar</button><button><span>🏆</span>Puanlar</button><button><span>♙</span>Profil</button></nav>
 <div class="modal" id="modal"><div class="dialog"><h2 id="modalTitle">Play Game</h2><p id="modalText">Oyun alanı hazırlanıyor.</p><button class="cta" id="closeModal">Kapat</button></div></div>
-<script>
-const modal=document.getElementById('modal'),title=document.getElementById('modalTitle'),message=document.getElementById('modalText');
-function show(t,m){title.textContent=t;message.textContent=m;modal.classList.add('open')}
-document.getElementById('closeModal').addEventListener('click',()=>modal.classList.remove('open'));
-modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
-document.querySelectorAll('[data-game]').forEach(b=>b.addEventListener('click',()=>{const names={penalty:'Penaltı Atışı',quiz:'Spor Bilgi Yarışması',memory:'Hafıza Oyunu',reflex:'Refleks Oyunu'};show(names[b.dataset.game],'Bu mini oyun için arayüz bağlantısı hazır. Oynanabilir oyun mekaniği sonraki geliştirme aşamasında eklenecek.');}));
-document.getElementById('startBtn').addEventListener('click',()=>show('Play Game','Spor istatistiklerini keşfet veya mini oyunlardan birini seç. Bu demo sürümünde canlı maç verisi bulunmuyor.'));
-document.getElementById('profileBtn').addEventListener('click',()=>show('Oyuncu Profili','Profil ve hesap oluşturma özellikleri sonraki aşamada eklenecek.'));
-document.getElementById('allMatches').addEventListener('click',()=>show('Maç Merkezi','Şu anda yalnızca örnek maç satırları gösteriliyor. Canlı skor entegrasyonu henüz yapılmadı.'));
-document.getElementById('gamesBtn').addEventListener('click',()=>show('Mini Oyunlar','Penaltı, spor bilgi yarışması, hafıza ve refleks oyunları sıradaki geliştirme alanlarıdır.'));
-</script></body></html>
+<script src="app.js" defer></script></body></html>
